@@ -23,6 +23,7 @@ Note: A separate 5V regulator (such as a buck converter) could be used for the s
 - **2×** 18650 Li-ion batteries (3.7v each)
 - **1×** 18650 battery holder
 - **1×** 2WD robot chasis kit
+- **1×** Bread board
 - **30×** jumber wires
 
 
